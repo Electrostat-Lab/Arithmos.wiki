@@ -12,6 +12,7 @@ gh repo clone Scrappers-glitch/Arithmos
 ## 2) Do your changes : 
 - To add your `java-code` use the `code/java/src/` directory and add only one package then your code inside (currently the build doesn't support no packages build or chained packages, so sad i know).
 - To add your native code `C/C++` use the `code/natives/includes` for headers `.h` files and `/libs` for `.c` `.cxx` and `.cpp` files (also natives follow the same limitations with packages as java does).
+- Find the books in readme for `Algorithms/Data Structures`, `Java`, `Natives` and `Bash`.
 
 ## 3) Do a PR : 
 - Use these commands : 
@@ -28,7 +29,7 @@ Username for 'https://github.com':
 Password for 'https://scrappers.tm@gmail.com@github.com': **ACCESS_TOCKEN**
 ```
 Notes : 
-
+-> Make sure to replace `**?username=**` with your github user name and `**ACCESS_TOCKEN**` with your git access tocken.
 
 
 
