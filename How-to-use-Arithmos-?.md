@@ -32,7 +32,7 @@ Notes :
 -> Make sure to replace `**?username=**` with your github user name and `**ACCESS_TOCKEN**` with your git access tocken.
 
 ## 4)`Scala`, `Kotlin` and `Groovy` :
-- You can use them as a replacement for `Java` and the sources got included as jar dependencies for the final jar (you cannot use call your java class in scala/kotlin/groovy for now, they are just dependencies for now).
+- You can use them as a replacement for `Java` and the sources got included as jar dependencies for the final jar (you cannot call your java class in scala/kotlin/groovy for now, they are just dependencies for now).
 - To install kt/groovy/scala use `SDKMAN` sdk manager on gnu linux : 
 ```bash
 sdk install kotlin
@@ -43,4 +43,5 @@ sdk install groovy
 ```bash
 sdk install scala
 ```
+## 5) Clojure is still --WIP--
 
