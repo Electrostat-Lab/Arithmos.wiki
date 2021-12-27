@@ -1,0 +1,18 @@
+Welcome to the Arithmos wiki!
+
+This section would show you how to build Arithmos from sources and add your arithmetic and algorithmic code. ENJOY !
+
+## 1) Fork and Clone : 
+- Fork from github fork.
+- Navigate to your desired directory of project `cd your-directory`.
+- Clone from command line using : 
+```bash
+gh repo clone Scrappers-glitch/Arithmos
+```
+## 2) Do your changes : 
+- To add your `java-code` use the `code/java/src/` directory and add only one package then your code inside (currently the build doesn't support no packages build or chained packages, so sad i know).
+- To add your native code `C/C++` use the `code/natives/includes` for headers `.h` files and `/libs` for `.c` `.cxx` and `.cpp` files (also natives follow the same limitations with packages as java does).
+
+## 3) Do a PR : 
+- Use these commands : 
+
