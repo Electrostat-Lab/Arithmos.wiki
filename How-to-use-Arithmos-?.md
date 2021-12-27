@@ -15,4 +15,20 @@ gh repo clone Scrappers-glitch/Arithmos
 
 ## 3) Do a PR : 
 - Use these commands : 
+```bash
+# create a new branch
+git checkout -b alpha-update
+# add some files to the upcoming commit
+git add .
+# commit to the branch
+git commit -m 'Your commit message !'
+# push the commit to the branch
+git push --set-upstream https://github.com/**?username=**/Arithmos.git alpha-update
+Username for 'https://github.com': 
+Password for 'https://scrappers.tm@gmail.com@github.com': **ACCESS_TOCKEN**
+```
+Notes : 
+
+
+
 
