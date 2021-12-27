@@ -10,8 +10,8 @@ This section would show you how to build Arithmos from sources and add your arit
 gh repo clone Scrappers-glitch/Arithmos
 ```
 ## 2) Do your changes : 
-- To add your `java-code` use the `code/java/src/` directory and add only one package then your code inside (currently the build doesn't support no packages build or chained packages, so sad i know).
-- To add your native code `C/C++` use the `code/natives/includes` for headers `.h` files and `/libs` for `.c` `.cxx` and `.cpp` files (also natives follow the same limitations with packages as java does).
+- To add your `java-code` use the `code/java/src/` directory and add only one package then your code inside.
+- To add your native code `C/C++` use the `code/natives/includes` for headers `.h` files and `/libs` for `.c` `.cxx` and `.cpp` files.
 - Find the books in readme for `Algorithms/Data Structures`, `Java`, `Natives` and `Bash`.
 
 ## 3) Do a PR : 
@@ -31,5 +31,17 @@ Password for 'https://scrappers.tm@gmail.com@github.com': **ACCESS_TOCKEN**
 Notes : 
 -> Make sure to replace `**?username=**` with your github user name and `**ACCESS_TOCKEN**` with your git access tocken.
 
+## 4) You can use `Scala`, `Kotlin` and `Groovy` as well as a replacement for `Java` and the sources got included as jar dependencies for the final jar (you cannot use call your java class in scala/kotlin/groovy for now, they are just dependencies for now).
 
+To install kt/groovy/scala use `SDKMAN` sdk manager on gnu linux : 
+
+```bash
+sdk install kotlin
+```
+```bash 
+sdk install groovy
+```
+```bash
+sdk install scala
+```
 
