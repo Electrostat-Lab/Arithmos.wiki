@@ -31,10 +31,9 @@ Password for 'https://scrappers.tm@gmail.com@github.com': **ACCESS_TOCKEN**
 Notes : 
 -> Make sure to replace `**?username=**` with your github user name and `**ACCESS_TOCKEN**` with your git access tocken.
 
-## 4) You can use `Scala`, `Kotlin` and `Groovy` as well as a replacement for `Java` and the sources got included as jar dependencies for the final jar (you cannot use call your java class in scala/kotlin/groovy for now, they are just dependencies for now).
-
-To install kt/groovy/scala use `SDKMAN` sdk manager on gnu linux : 
-
+## 4)`Scala`, `Kotlin` and `Groovy` :
+- You can use them as a replacement for `Java` and the sources got included as jar dependencies for the final jar (you cannot use call your java class in scala/kotlin/groovy for now, they are just dependencies for now).
+- To install kt/groovy/scala use `SDKMAN` sdk manager on gnu linux : 
 ```bash
 sdk install kotlin
 ```
