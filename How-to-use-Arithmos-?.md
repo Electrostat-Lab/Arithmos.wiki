@@ -45,3 +45,86 @@ sdk install scala
 ```
 ## 5) Clojure is still --WIP--
 
+## 6) Assemble a jar  : 
+```bash
+┌─[twisted@parrot]─[~/GradleProjects/Arithmos/build/assemble]
+└──╼ $./assembleJAR.sh 
+Compiling the project
+
+--------Script start--------
+
+---MajorTask@Build Scala : Scala build started
+ Task@Build Compile Scala : Succeeded
+---MajorTask@Build Scala : Scala build finished
+
+---MajorTask@Build Kotlin : Kotlin build started
+ Task@Build Compile Kotlin : Succeeded
+---MajorTask@Build Kotlin : Kotlin build finished
+
+---MajorTask@Build Groovy : Groovy build started
+ Task@Build Compile Groovy : Succeeded
+---MajorTask@Build Groovy : Groovy build finished
+
+---MajorTask@Build Java Sources : Java build started
+ Task@Build Compile Java : Succeeded
+---MajorTask@Build Java Sources : Java build finished
+
+---MajorTask@Build Native Sources : Native build started
+---MajorTask@Build Native Sources : Found native sources---
+ Task@Build Linux-x86-x64 : Succeeded
+ Task@Build Android-Arm-64 : Succeeded
+ Task@Build Android-Arm-32 : Succeeded
+ Task@Build Android-Intel-64 : Succeeded
+ Task@Build Android-Intel-32 : Succeeded
+---MajorTask@Build Native Sources : Succeeded---
+---MajorTask@Build Native Sources : Native build finished
+
+--------Script end--------
+Assemble JAR
+
+--------Script start--------
+ Task@Clean : Completed
+
+ Task@MakeOutputDirectory : Completed
+
+ Task@CreateJarManifest : Completed
+
+ Task@MakeDependenciesDirectory : Completed
+
+ Task@AddJavaDependencies : Completed
+
+ Task@AddLinuxNativeDependencies : Completed
+
+script.sh: line 86: [[: adding: lib/ (stored 0%)
+  adding: lib/armeabi-v7a/ (stored 0%)
+  adding: lib/armeabi-v7a/libc++_shared.so (deflated 72%)
+  adding: lib/armeabi-v7a/libArithmosNatives.so (deflated 66%)
+  adding: lib/arm64-v8a/ (stored 0%)
+  adding: lib/arm64-v8a/libc++_shared.so (deflated 76%)
+  adding: lib/arm64-v8a/libArithmosNatives.so (deflated 63%)
+  adding: lib/x86_64/ (stored 0%)
+  adding: lib/x86_64/libc++_shared.so (deflated 75%)
+  adding: lib/x86_64/libArithmosNatives.so (deflated 62%)
+  adding: lib/x86/ (stored 0%)
+  adding: lib/x86/libc++_shared.so (deflated 72%)
+  adding: lib/x86/libArithmosNatives.so (deflated 55%): syntax error in expression (error token is ": lib/ (stored 0%)
+  adding: lib/armeabi-v7a/ (stored 0%)
+  adding: lib/armeabi-v7a/libc++_shared.so (deflated 72%)
+  adding: lib/armeabi-v7a/libArithmosNatives.so (deflated 66%)
+  adding: lib/arm64-v8a/ (stored 0%)
+  adding: lib/arm64-v8a/libc++_shared.so (deflated 76%)
+  adding: lib/arm64-v8a/libArithmosNatives.so (deflated 63%)
+  adding: lib/x86_64/ (stored 0%)
+  adding: lib/x86_64/libc++_shared.so (deflated 75%)
+  adding: lib/x86_64/libArithmosNatives.so (deflated 62%)
+  adding: lib/x86/ (stored 0%)
+  adding: lib/x86/libc++_shared.so (deflated 72%)
+  adding: lib/x86/libArithmosNatives.so (deflated 55%)")
+ Task@AddNativeDependencies : Completed
+
+ Task@AddAssets : Completed
+
+ Task@CreateJar : Completed
+
+--------Script end--------
+```
