@@ -13,14 +13,19 @@ final long elapsedTime = endTime - startTime;
 Using CPU clocks : 
 [C/C++]
 ```c
+#include <iostream>
 #include<ctime>
-
+/* Directives */
 const double* getCPUClock();
 void algorithm();
-
+/* Definitions */
 const double* getCPUClock() {
-   clock_t cpu = clock();
-   const double* cpuTime = (double*) &cpu;
+   /* create a pointer mem location */
+   clock_t* cpu = new clock_t();
+   /* allocate the memory with the current cpu clock */
+   *cpu = clock();
+   /* get the time from the clock */
+   const double* cpuTime = (double*) cpu;
    return cpuTime;
 }
 
@@ -30,6 +35,13 @@ void algorithm() {
   const double endTime = *getCPUClock();
   /* algorithm return */
   const double elapsedTime = endTime - startTime;
+  std::cout << "elapsedTime in seconds = " << elapsedTime / CLOCKS_PER_SEC;
+}
+
+
+int main() {
+    algorithm();
+    return 0;
 }
 
 ```
