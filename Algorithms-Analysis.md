@@ -107,6 +107,7 @@ The simplest form of time functions, used to describe the time for the basic com
 - etc... 
 <br/>
 `Graph View : a straight line parallel to the x-axis.`
+<br/>
 ----
 #### 2) The Linear function : 
 `Complexity = f(n) = n` or `f(n) = c * g(n)`, where n is the number of inputs and the function coordinates here are (n1, n1), (n2, n2), (n3, n3),......
@@ -118,3 +119,4 @@ It represents multiple basic operations, examples :
 - Adding a scalar to a vector, `Complexity = f(n) = c * g(n) = f(V-Size) = c * g(V-Size) = 1 (fundamental complexity) * V-Size`
 <br/>
 `Graph View : diagonal straight line emerging from the origin point and moving obliquely in proportion to orthogonal plane (x and y).`
+<br/>
