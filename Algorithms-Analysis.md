@@ -98,9 +98,21 @@ Let's talk about each of these separately and illustrate on our algorithms state
 ----
 #### 1) The Constant function : 
 `Complexity = f(n) = c`, where n is the number of inputs and c is a constant value representing the time complexity. <br/>
+Most basic operations are represented by `f(n) = 1`.
 The simplest form of time functions, used to describe the time for the basic computer operations : 
 - Adding.
 - Subtracting (which is adding the 2's complement of a number).
 - Assigning a value to a variable.
 - Comparing 2 numbers.
 - etc... 
+`Graph View : a straight line parallel to the x-axis.`
+----
+#### 2) The Linear function : 
+`Complexity = f(n) = n` or `f(n) = c * g(n)`, where n is the number of inputs and the function coordinates here are (n1, n1), (n2, n2), (n3, n3),......
+in which the time complexity is equal to the number of inputs. <br/>
+Considered the best time we want to achieve when dealing with data structured algorithms. <br/>
+It represents multiple basic operations, examples : 
+- Comparing number x to each element in an array of size n.
+- Matrices addition and subtraction operations, `Complexity = 1 (fundamental complexity) * M1-Size * M2-Size`.
+- Adding a scalar to a vector, `Complexity = f(n) = c * g(n) = f(V-Size) = c * g(V-Size) = 1 (fundamental complexity) * V-Size`
+`Graph View : diagonal straight line emerging from the origin point and moving obliquely in proportion to orthogonal plane (x and y).`
