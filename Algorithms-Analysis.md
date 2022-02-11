@@ -108,7 +108,7 @@ The simplest form of time functions, used to describe the time for the basic com
 - Assigning a value to a variable.
 - Comparing 2 numbers.
 - etc... 
-<br/>
+
 `Graph View : a straight line parallel to the x-axis.`
 
 ----
