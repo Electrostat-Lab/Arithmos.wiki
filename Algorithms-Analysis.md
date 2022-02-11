@@ -105,6 +105,7 @@ The simplest form of time functions, used to describe the time for the basic com
 - Assigning a value to a variable.
 - Comparing 2 numbers.
 - etc... 
+<br/>
 `Graph View : a straight line parallel to the x-axis.`
 ----
 #### 2) The Linear function : 
@@ -115,4 +116,5 @@ It represents multiple basic operations, examples :
 - Comparing number x to each element in an array of size n.
 - Matrices addition and subtraction operations, `Complexity = 1 (fundamental complexity) * M1-Size * M2-Size`.
 - Adding a scalar to a vector, `Complexity = f(n) = c * g(n) = f(V-Size) = c * g(V-Size) = 1 (fundamental complexity) * V-Size`
+<br/>
 `Graph View : diagonal straight line emerging from the origin point and moving obliquely in proportion to orthogonal plane (x and y).`
