@@ -69,3 +69,12 @@ elapsedTime = endTime - startTime
 - Different code may be needed when changing the environment.
 ---
 ## Mathematical tools (higher level analysis) : 
+Time complexity is defined as a `function` of the number and the type of the algorithm input ignoring other conditions such as software env and cpu/hardware vendor.
+### These are the seven most common types of time complexity functions that can be used to describe algorithms in terms of (n) which stands for the number of inputs : 
+- The constant function, `f(n) = c`, where n is the number or the size of the input.
+- The Logarithmic function.
+- The Linear function.
+- The N-Log-N function.
+- The Quadratic function.
+- The Cubic function and other polynomials.
+- The Exponential function.
