@@ -45,6 +45,19 @@ int main() {
 }
 
 ```
+[Python]
+```py
+# importing time module
+import time
+
+def algorithm() :  
+/* algorithm start */
+startTime = time.clock()
+/* algorithm code goes here */
+endTime = time.clock()
+/* algorithm returns */
+elapsedTime = endTime - startTime
+```
 
 ### Pros :+1: 
 - Easy to manipulate in code, despite of previously unknown complexity type (function type) for unknown source code for example.
