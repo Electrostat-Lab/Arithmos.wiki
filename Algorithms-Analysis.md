@@ -14,23 +14,24 @@ Using CPU clocks :
 [C/C++]
 ```c
 #include<ctime>
-const clock_t* getCPUClock() {
-   const clock_t* clock = new clock_t(void);
-   return clock;
+
+const double* getCPUClock();
+void algorithm();
+
+const double* getCPUClock() {
+   clock_t cpu = clock();
+   const double* cpuTime = (double*) &cpu;
+   return cpuTime;
 }
 
 void algorithm() {
-  const clock_t startTime = *getCPUClock();
+  const double startTime = *getCPUClock();
   /* algorithm code */
-  const clock_t endTime = *getCPUClock();
+  const double endTime = *getCPUClock();
   /* algorithm return */
-  const clock_t = endTime - startTime;
+  const double elapsedTime = endTime - startTime;
 }
 
-```
-
-[Python]
-```py
 ```
 
 ### Pros :+1: 
