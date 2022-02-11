@@ -84,7 +84,9 @@ Time complexity is defined as a `function` of the number and the type of the alg
 - Doesn't take the environment and the cpu type/units into the account while calculating the algorithm elapsed time.
 - Hard to find the algorithm time representative function.
 
-### These are the seven most common types of time complexity functions that can be used to describe algorithms in terms of (n) which stands for the number of inputs : 
+These are the seven most common types of time complexity functions that can be used to describe algorithms in terms of (n) which stands for the number of inputs : 
+
+### Seven Most common timing functions :
 - The constant function, `f(n) = c`, where n is the number or the size of the input.
 - The Logarithmic function or the inverse of the exponential function, `f(n) = log<b>(n)`, where n is the size of the input and b is the exponential function `base`.
 - The Linear function.
