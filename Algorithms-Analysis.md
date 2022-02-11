@@ -75,11 +75,30 @@ Ref : https://www.geeksforgeeks.org/python-time-clock-method/#:~:text=clock()%20
 ---
 ## Mathematical tools (higher level analysis) : 
 Time complexity is defined as a `function` of the number and the type of the algorithm input ignoring other conditions such as software env and cpu/hardware vendor.
+
+### Pros :+1: 
+- No need to implement the algorithm in order to study it.
+- Effectively compare the functions based on the number of inputs.
+
+### Cons :-1: 
+- Doesn't take the environment and the cpu type/units into the account while calculating the algorithm elapsed time.
+- Hard to find the algorithm time representative function.
+
 ### These are the seven most common types of time complexity functions that can be used to describe algorithms in terms of (n) which stands for the number of inputs : 
 - The constant function, `f(n) = c`, where n is the number or the size of the input.
-- The Logarithmic function.
+- The Logarithmic function or the inverse of the exponential function, `f(n) = log<b>(n)`, where n is the size of the input and b is the exponential function `base`.
 - The Linear function.
 - The N-Log-N function.
 - The Quadratic function.
 - The Cubic function and other polynomials.
 - The Exponential function.
+Let's talk about each of these separately and illustrate on our algorithms stated on this repo.
+----
+1) The Constant function : 
+`Complexity = f(n) = c`, where n is the number of inputs and c is a constant value representing the time complexity.
+The simplest form of time functions, used to describe the time for the basic computer operations : 
+- Adding.
+- Subtracting (which is adding the 2's complement of a number).
+- Assigning a value to a variable.
+- Comparing 2 numbers.
+- etc... 
