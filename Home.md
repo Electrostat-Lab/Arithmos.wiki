@@ -1,1 +1,2 @@
-Welcome to the Arithmos wiki!
+### Welcome to the Arithmos wiki!
+Use the navigation and the booklet as a guide for your path, your weapons to analyze an algorithm is either experimental analysis or higher level analysis, we will make sure to discuss both of them and hopefully you will find the right tools to analyze your algorithm professionally.
