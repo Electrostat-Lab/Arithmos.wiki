@@ -10,6 +10,8 @@ final long endTime = System.currentTimeMillis();
 final long elapsedTime = endTime - startTime;
 /* algorithm return */
 ```
+Ref : https://docs.oracle.com/javase/9/troubleshoot/time-zone-settings-jre.htm#JSTGD362
+
 Using CPU clocks : 
 [C/C++]
 ```c
@@ -45,6 +47,8 @@ int main() {
 }
 
 ```
+Ref : https://www.ibm.com/docs/en/zos/2.4.0?topic=functions-clock-determine-processor-time
+
 [Python]
 ```py
 # importing time module
@@ -58,6 +62,7 @@ endTime = time.clock()
 /* algorithm returns */
 elapsedTime = endTime - startTime
 ```
+Ref : https://www.geeksforgeeks.org/python-time-clock-method/#:~:text=clock()%20method%20of%20time,name%20to%20get%20the%20result.
 
 ### Pros :+1: 
 - Easy to manipulate in code, despite of previously unknown complexity type (function type) for unknown source code for example.
