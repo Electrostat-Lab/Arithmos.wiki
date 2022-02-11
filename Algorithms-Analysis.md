@@ -97,7 +97,7 @@ These are the seven most common types of time complexity functions that can be u
 Let's talk about each of these separately and illustrate on our algorithms stated on this repo.
 ----
 #### 1) The Constant function : 
-`Complexity = f(n) = c`, where n is the number of inputs and c is a constant value representing the time complexity.
+`Complexity = f(n) = c`, where n is the number of inputs and c is a constant value representing the time complexity. <br/>
 The simplest form of time functions, used to describe the time for the basic computer operations : 
 - Adding.
 - Subtracting (which is adding the 2's complement of a number).
