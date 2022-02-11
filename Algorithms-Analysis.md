@@ -1,5 +1,37 @@
 # Types of algorithm analysis tools :
 ## Experimental tools (low level analysis) : 
+Involves implementing the method or the algorithm and calculating the `elapsedTime` which is the time the algorithm has spent since its start.
+#### Approach : 
+[Java]
+```java
+final long startTime = System.currentTimeMillis();
+/* algorithm code here */
+final long endTime = System.currentTimeMillis();
+final long elapsedTime = endTime - startTime;
+/* algorithm return */
+```
+Using CPU clocks : 
+[C/C++]
+```c
+#include<ctime>
+const clock_t* getCPUClock() {
+   const clock_t* clock = new clock_t(void);
+   return clock;
+}
+
+void algorithm() {
+  const clock_t startTime = *getCPUClock();
+  /* algorithm code */
+  const clock_t endTime = *getCPUClock();
+  /* algorithm return */
+  const clock_t = endTime - startTime;
+}
+
+```
+
+[Python]
+```py
+```
 
 ### Pros :+1: 
 - Easy to manipulate in code, despite of previously unknown complexity type (function type) for unknown source code for example.
