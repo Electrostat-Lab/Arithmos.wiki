@@ -95,8 +95,11 @@ These are the seven most common types of time complexity functions that can be u
 - The Cubic function and other polynomials.
 - The Exponential function.
 Let's talk about each of these separately and illustrate on our algorithms stated on this repo.
+
 ----
+
 #### 1) The Constant function : 
+
 `Complexity = f(n) = c`, where n is the number of inputs and c is a constant value representing the time complexity. <br/>
 Most basic operations are represented by `f(n) = 1`.
 The simplest form of time functions, used to describe the time for the basic computer operations : 
@@ -107,16 +110,19 @@ The simplest form of time functions, used to describe the time for the basic com
 - etc... 
 <br/>
 `Graph View : a straight line parallel to the x-axis.`
-<br/>
+
 ----
+
 #### 2) The Linear function : 
+
 `Complexity = f(n) = n` or `f(n) = c * g(n)`, where n is the number of inputs and the function coordinates here are (n1, n1), (n2, n2), (n3, n3),......
-in which the time complexity is equal to the number of inputs. <br/>
-Considered the best time we want to achieve when dealing with data structured algorithms. <br/>
+in which the time complexity is equal to the number of inputs.
+
+Considered the best time we want to achieve when dealing with data structured algorithms.
+
 It represents multiple basic operations, examples : 
 - Comparing number x to each element in an array of size n.
 - Matrices addition and subtraction operations, `Complexity = 1 (fundamental complexity) * M1-Size * M2-Size`.
 - Adding a scalar to a vector, `Complexity = f(n) = c * g(n) = f(V-Size) = c * g(V-Size) = 1 (fundamental complexity) * V-Size`
-<br/>
+
 `Graph View : diagonal straight line emerging from the origin point and moving obliquely in proportion to orthogonal plane (x and y).`
-<br/>
