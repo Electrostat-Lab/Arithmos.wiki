@@ -126,3 +126,45 @@ It represents multiple basic operations, examples :
 - Adding a scalar to a vector, `Complexity = f(n) = c * g(n) = f(V-Size) = c * g(V-Size) = 1 (fundamental complexity) * V-Size`
 
 `Graph View : diagonal straight line emerging from the origin point and moving obliquely in proportion to orthogonal plane (x and y).`
+
+----
+
+#### 3) The Logarithmic function :
+`Complexity = f(n) = log<b>(n)`, where b is the base of its exponential function and n is the number of inputs.
+
+- Represents the inverse of the exponential function.
+
+- Default base is 2 for computer systems.
+
+- The most ubiquitous (widespread) time function ever.
+
+- Grows less rapidly than the linear function (f(n) = log<b>(n) is better than f(n) = n).
+
+`Graph View : inverse of f(n) = b ^ n.`
+
+----
+
+#### 4) The N-Log-N function : 
+`Complexity = f(n) = n * log<b>(n)`, where b is the base of its exponential function and n is the number of inputs, this time the algorithm that is represented by `log<b>(n)` is performed `n` times, this form of time complexity takes place when we try to apply alogrithm with an array of `n` size.
+
+- Represents the multiplicity of the `logarithmic function`.
+
+- Default base is 2.
+
+- Grows more rapidly than the logarithmic function and linear function, but less rapidly than the quadratic function.
+
+`Graph View : Log<b>(n) function with a vertical growth (n).`
+
+----
+
+#### 5) The Quadratic function :
+`Complexity = f(n) = n * n = n ^ 2`, where n is the number of the algorithm input.
+
+- Represents the multiplicity of the `Linear function`.
+
+- Examples : nested loops, when we build an algorithm that uses 2 loops each of which uses a linear complexity (f(n) = n), so `the anticipated time = n * n = n ^ 2`.
+
+`Graph View : exponential growth of power 2.`
+
+----
+
