@@ -55,11 +55,11 @@ Ref : https://www.ibm.com/docs/en/zos/2.4.0?topic=functions-clock-determine-proc
 import time
 
 def algorithm() :  
-/* algorithm start */
+# algorithm start 
 startTime = time.clock()
-/* algorithm code goes here */
+# algorithm code goes here 
 endTime = time.clock()
-/* algorithm returns */
+# algorithm returns 
 elapsedTime = endTime - startTime
 ```
 Ref : https://www.geeksforgeeks.org/python-time-clock-method/#:~:text=clock()%20method%20of%20time,name%20to%20get%20the%20result.
